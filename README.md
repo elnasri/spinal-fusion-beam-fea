@@ -12,7 +12,9 @@ Spinal fusion surgery for scoliosis attaches a stiff titanium rod (E ≈ 110 GPa
 
 In this project, I try to look at how the load splits between the bone and the rod at a fused level and how much that load split changes with bone stiffness. However, bone stiffness varies across patients depending on their age, bone density, and conditions like osteoporosis(weak and brittle bones) , so running one simulation with a single stiffness value misses a lot of context and details. 
 
-I model the spine as a chain of 2D beam elements with a slight sideways curve, placing two elements in parallel at the fused level for the bone and the rod
+I model the spine as a chain of 2D beam elements with a slight sideways curve, placing two elements in parallel at the fused level for the bone and the rod.
+
+The model itself is very simplified, with linear elastic material and basic geometry. I built it to work through the full pipeline of FEA, surrogate modeling, and uncertainty analysis, so of course not for clinical prediction.
 
 
 ## Plan
